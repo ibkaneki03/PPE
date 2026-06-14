@@ -1,0 +1,7 @@
+body { font-family: 'Segoe UI', Arial, sans-serif; background:#f2f4f7; }
+.navbar-nav .nav-link { color:#fff; }
+.navbar-nav .nav-link:hover { color:#E0A82E; }
+h3 { color:#14213D; }
+.btn-primary { background:#14213D; border-color:#14213D; }
+.btn-primary:hover { background:#1f2d52; border-color:#1f2d52; }
+footer { font-size:.9rem; }
